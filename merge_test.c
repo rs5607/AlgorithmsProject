@@ -92,7 +92,6 @@ void run_merge_test() {
         working_array = array_opener(get_filename(1000000, 'u', i), 1000000);
         start_merge = clock();
         merge_sort(1000000, working_array);
-        selection_sort(10000, working_array);
         end_merge = clock();
         runtime_merge = ((double)(end_merge - start_merge)) / CLOCKS_PER_SEC * 1000.0; //runtime in ms
         fprintf(m_unsorted_runtime, "%f\n", runtime_merge); //print runtime to log file
